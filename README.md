@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="brand/banner.png" alt="SwitchLoader" width="100%">
+  <img src="https://im-that-guy-16.github.io/app-artwork/assets/SwitchLoader/brand/banner.png" alt="SwitchLoader" width="100%">
 </p>
 
 <p align="center">
