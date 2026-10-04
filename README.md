@@ -1,63 +1,48 @@
 <p align="center">
-  <img src="https://im-that-guy-16.github.io/app-artwork/assets/SwitchLoader/brand/banner.png" alt="SwitchLoader" width="100%">
+  <img src="brand/readme-banner.svg" alt="SwitchLoader banner" width="100%">
 </p>
 
 <p align="center">
   <img alt="Platform" src="https://img.shields.io/badge/Platform-macOS-111827?style=for-the-badge&logo=apple&logoColor=white">
-  <img alt="Swift" src="https://img.shields.io/badge/Swift-SwiftUI-F05138?style=for-the-badge&logo=swift&logoColor=white">
-  <img alt="Metadata" src="https://img.shields.io/badge/Metadata-IGDB-9147FF?style=for-the-badge">
-  <img alt="Requires" src="https://img.shields.io/badge/Requires-libusb-0A84FF?style=for-the-badge">
+  <img alt="Visibility" src="https://img.shields.io/badge/Visibility-Private-111827?style=for-the-badge&logo=github&logoColor=white">
+  <img alt="Category" src="https://img.shields.io/badge/Category-Mac%20App-2563EB?style=for-the-badge">
 </p>
 
----
+# SwitchLoader
 
-## Overview
+Native macOS companion app for Nintendo Switch workflows.
 
-SwitchLoader is a multi-use companion tool: a local game library with metadata and
-artwork management, queue building, file utilities, and RCM payload injection.
+## Highlights
 
-## Features
+- Native macOS companion app for Nintendo Switch workflows.
+- Private GitHub repository with a clean local checkout.
+- Brand assets and README artwork live in `brand/`.
 
-- Native macOS app built with SwiftUI.
-- Local game library with IGDB metadata, fanart, cover art, title artwork, trailers,
-  file sizes and quick selection.
-- Custom title artwork overrides from image URLs or local files.
-- Split and merge tools for large local files.
-- RCM payload selection, connection status and injection.
-- Activity log for transfer, metadata, library and RCM events.
+## Tech Stack
 
-## Requirements
+- `Swift`
+- `Xcode`
+- `SwiftPM`
+- `AppKit / SwiftUI`
 
-| | |
-|---|---|
-| macOS | 13 or later |
-| Xcode | 15 or later |
-| Dependency | `libusb` |
+## Repository Map
 
-```sh
-brew install libusb
+- `Sources/` - source, assets, or supporting project files.
+- `App/` - source, assets, or supporting project files.
+- `Tests/` - source, assets, or supporting project files.
+- `brand/` - source, assets, or supporting project files.
+
+## Build / Open
+
+```bash
+swift build
 ```
 
-The checked-in Xcode project is configured for the standard Apple Silicon Homebrew
-layout.
+## Notes
 
-## Build and run
+- Build products, derived data, local credentials, and generated caches should stay out of Git.
+- Keep app artwork in `brand/` so the README and GitHub listing stay consistent.
 
-**Terminal**
+## License
 
-```sh
-swift run SwitchLoader
-swift test
-```
-
-**Xcode**
-
-Open `SwitchLoader.xcodeproj` and run the `SwitchLoader` scheme.
-
-## Targets
-
-| Target | Purpose |
-|---|---|
-| `SwitchLoader` | The macOS app |
-| `SwitchLoaderCore` | Reusable transfer and file framework |
-| `App/Assets.xcassets` | App icon and assets |
+See [LICENSE](LICENSE) if present in this repository.
